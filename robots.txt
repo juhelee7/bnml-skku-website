@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bionanomaterials.org/sitemap.xml
+Sitemap: https://bionano.skku.edu/sitemap.xml
