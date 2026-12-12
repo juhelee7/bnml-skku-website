@@ -1,8 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://bionano.skku.edu/</loc><lastmod>2026-11-29</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://bionano.skku.edu/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <image:image>
+      <image:loc>https://bionano.skku.edu/assets/pi-jeongheon-lee.jpg</image:loc>
+      <image:title>Prof. Jung Heon Lee (이정헌), Sungkyunkwan University</image:title>
+      <image:caption>Prof. Jung Heon Lee (이정헌), Director of the Biological &amp; Nanoscale Materials Laboratory, Sungkyunkwan University</image:caption>
+    </image:image>
+  </url>
   <url><loc>https://bionano.skku.edu/research/</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://bionano.skku.edu/group/</loc><lastmod>2026-11-21</lastmod></url>
+  <url>
+    <loc>https://bionano.skku.edu/group/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <image:image>
+      <image:loc>https://bionano.skku.edu/assets/pi-jeongheon-lee.jpg</image:loc>
+      <image:title>Prof. Jung Heon Lee (이정헌), Sungkyunkwan University</image:title>
+      <image:caption>Prof. Jung Heon Lee (이정헌), Professor of Materials Science &amp; Engineering and Vice Dean of the College of Engineering, Sungkyunkwan University</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bionano.skku.edu/assets/pi-jeongheon-lee-square.jpg</image:loc>
+      <image:title>Prof. Jung Heon Lee (이정헌) portrait</image:title>
+      <image:caption>Portrait of Prof. Jung Heon Lee (이정헌), Sungkyunkwan University</image:caption>
+    </image:image>
+  </url>
   <url><loc>https://bionano.skku.edu/researchers/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://bionano.skku.edu/alumni/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://bionano.skku.edu/publications/</loc><lastmod>2026-11-21</lastmod></url>
